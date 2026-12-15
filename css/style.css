@@ -249,14 +249,30 @@ a:hover { text-decoration: underline; }
   align-items: center;
   justify-content: center;
   margin-bottom: 14px;
+  flex-shrink: 0;
 }
+.card-head .card-icon { margin-bottom: 0; }
 .card-icon svg { width: 19px; height: 19px; }
 .card-icon-navy { background: rgba(47, 76, 119, 0.12); color: var(--color-accent-dark); }
 .card-icon-warm { background: rgba(237, 126, 50, 0.14); color: var(--color-accent-warm-dark); }
 
-.resource-detail { margin-top: 20px; }
+.resource-detail { margin-top: 14px; }
 .resource-detail p { margin-bottom: 14px; }
 .resource-detail p:last-child { margin-bottom: 0; }
+
+/* Resources: stacked cards with pastel tints */
+#resources .card-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+#resources .card-grid .card {
+  border: none;
+}
+.tint-blue  { background: #f7f9fc; }
+.tint-peach { background: #fef9f6; }
+.tint-rose  { background: #fdf7f8; }
+.tint-sage  { background: #f8fbf7; }
 
 /* People */
 .people-grid { margin-bottom: 8px; }
